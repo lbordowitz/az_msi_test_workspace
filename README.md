@@ -35,5 +35,6 @@ $ sudo snap install tenv
 $ export PATH=$(tenv update-path)
 $ tenv opentofu use 1.11.2
 $ tenv opentofu install
-$ run SCP'd thing
+$ tofu init
+$ tofu apply
 ```
