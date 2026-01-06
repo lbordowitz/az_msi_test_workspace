@@ -1,1 +1,4 @@
 *.tfvars
+*.terraform*
+*.tfstate*
+On-VM/main.tf

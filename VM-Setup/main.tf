@@ -135,5 +135,10 @@ resource "azurerm_linux_virtual_machine" "example" {
     identity_ids = [azurerm_user_assigned_identity.example.id]
   }
 
-  depends_on = [azurerm_role_assignment.example]
+  depends_on = [azurerm_role_assignment.blob_contributor]
+}
+
+resource "local_file" "on_vm_tf" {
+  content = templatefile("out.tf.tpl", {rg_name = local.resource_group_name, storage_account_name = local.storage_account_name, container_name = local.container_name})
+  filename = "../On-VM/main.tf"
 }
