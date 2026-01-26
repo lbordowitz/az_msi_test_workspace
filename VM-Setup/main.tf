@@ -131,7 +131,7 @@ resource "azurerm_linux_virtual_machine" "example" {
   }
 
   identity {
-    type         = "UserAssigned"
+    type         = "SystemAssigned, UserAssigned"
     identity_ids = [azurerm_user_assigned_identity.example.id]
   }
 
