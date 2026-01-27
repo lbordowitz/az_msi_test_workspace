@@ -33,8 +33,8 @@ Note: use of tenv here does not imply endorsement. We want to compare functional
 ```bash
 $ sudo snap install tenv
 $ export PATH=$(tenv update-path)
+$ export TENV_AUTO_INSTALL=true
 $ tenv opentofu use 1.11.2
-$ tenv opentofu install
 $ tofu init
 $ tofu apply
 ```
